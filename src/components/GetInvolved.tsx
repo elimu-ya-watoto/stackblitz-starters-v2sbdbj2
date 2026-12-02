@@ -57,28 +57,6 @@ export function GetInvolved() {
           </div>
         </div>
 
-        <a
-          href={INSTAGRAM_URL}
-          target="_blank"
-          rel="noreferrer"
-          className="reveal mb-10 group flex items-center justify-between gap-6 rounded-3xl border border-sand-200 bg-white p-8 lg:p-10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all"
-          data-delay="380"
-        >
-          <div className="flex items-center gap-5">
-            <div className="w-14 h-14 shrink-0 rounded-2xl bg-sand-100 text-ink-700 flex items-center justify-center group-hover:bg-ink-800 group-hover:text-white transition-colors">
-              <Instagram size={24} strokeWidth={2} />
-            </div>
-            <div>
-              <p className="text-sm font-bold uppercase tracking-widest text-clay-600">Síguenos en Instagram</p>
-              <p className="mt-1 font-display text-2xl font-semibold text-ink-800">@elimu_ya_watoto</p>
-            </div>
-          </div>
-          <span className="inline-flex items-center gap-2 rounded-full bg-ink-800 px-5 py-2.5 text-sm font-semibold text-white transition-colors group-hover:bg-ink-700">
-            Ver perfil
-            <ArrowRight size={16} />
-          </span>
-        </a>
-
         <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
           <div className="reveal group rounded-3xl bg-white border border-sand-200 p-8 hover:shadow-xl hover:-translate-y-1 transition-all" data-delay="420">
             <div className="w-14 h-14 rounded-2xl bg-clay-50 text-clay-700 flex items-center justify-center group-hover:bg-clay-500 group-hover:text-white transition-colors">

@@ -1,4 +1,6 @@
-import { ArrowRight, Play } from 'lucide-react';
+import { ArrowRight, Instagram, Play } from 'lucide-react';
+
+const INSTAGRAM_URL = 'https://www.instagram.com/elimu_ya_watoto?jplx=aDRucjV6dGttNXI=';
 
 export function Hero() {
   return (
@@ -62,13 +64,32 @@ export function Hero() {
             </a>
             <div className="flex flex-col justify-center rounded-2xl bg-white/95 px-5 py-3 text-ink-800 shadow-lg sm:min-w-[270px]">
               <span className="text-xs font-bold uppercase tracking-widest text-clay-600">Donaciones puntuales</span>
+              <span className="mt-1 text-xs font-medium">Beneficiario</span>
+              <span className="text-sm font-semibold">Elimu Ya Watoto</span>
               <span className="mt-1 text-xs font-medium">IBAN</span>
               <span className="font-mono text-sm font-semibold tracking-wide">ES22 0081 0513 4100 0195 0206</span>
+              <span className="mt-2 text-xs leading-snug text-ink-600">
+                Con <span className="font-bold text-forest-700">45 €</span> cubres la escolarización anual de un niño o niña en Rutshuru.
+              </span>
             </div>
           </div>
-          <div className="reveal mt-8 inline-flex items-center gap-3 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/20 px-4 py-3 text-sand-50" data-delay="600">
-            <span className="font-display text-3xl font-semibold text-yellow-300">33</span>
-            <span className="text-sm leading-snug text-sand-100">personas ya se han hecho<br />socias de Elimu Ya Watoto</span>
+          <div className="reveal mt-8 flex flex-col sm:flex-row gap-4" data-delay="600">
+            <div className="inline-flex items-center gap-3 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/20 px-4 py-3 text-sand-50">
+              <span className="font-display text-3xl font-semibold text-yellow-300">33</span>
+              <span className="text-sm leading-snug text-sand-100">personas ya se han hecho<br />socias de Elimu Ya Watoto</span>
+            </div>
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="group inline-flex items-center gap-3 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/20 px-4 py-3 text-sand-50 hover:bg-white/20 transition-colors"
+            >
+              <Instagram size={28} strokeWidth={2} />
+              <span className="text-sm leading-snug">
+                Síguenos en Instagram
+                <span className="block font-semibold">@elimu_ya_watoto</span>
+              </span>
+            </a>
           </div>
         </div>
       </div>
