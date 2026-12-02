@@ -20,22 +20,7 @@ export function GetInvolved() {
           </p>
         </div>
 
-        <div className="reveal mb-6 rounded-3xl bg-forest-700 p-8 lg:p-10 text-sand-50 shadow-lg relative overflow-hidden" data-delay="240">
-          <div className="absolute -top-16 -right-16 w-64 h-64 rounded-full bg-forest-600/40 blur-3xl" />
-          <div className="relative flex flex-col sm:flex-row sm:items-center gap-6">
-            <div className="w-16 h-16 shrink-0 rounded-2xl bg-forest-600 text-sand-50 flex items-center justify-center">
-              <GraduationCap size={32} strokeWidth={2} />
-            </div>
-            <div>
-              <p className="text-sm font-bold uppercase tracking-widest text-forest-200">Un gesto, todo un curso</p>
-              <p className="mt-2 text-lg leading-relaxed text-sand-100">
-                Con <span className="font-display text-2xl font-semibold text-yellow-300">45 €</span> cubres la escolarización anual de un niño o niña en Rutshuru.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div id="donar" className="reveal mb-6 rounded-3xl bg-yellow-400 p-8 lg:p-10 text-ink-900 shadow-lg" data-delay="300">
+        <div id="donar" className="reveal mb-6 rounded-3xl bg-yellow-400 p-8 lg:p-10 text-ink-900 shadow-lg" data-delay="240">
           <p className="text-sm font-bold uppercase tracking-widest text-ink-700">Donación desde 1 € al mes</p>
           <h3 className="mt-3 font-display text-3xl font-semibold">Educación para el Congo · Grupo Teaming</h3>
           <p className="mt-3 max-w-2xl leading-relaxed text-ink-700">También puedes colaborar mediante nuestro grupo de Teaming.</p>
