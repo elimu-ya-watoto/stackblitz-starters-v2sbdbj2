@@ -52,6 +52,14 @@ export function GetInvolved() {
 
         <div className="reveal mb-10 rounded-3xl border border-sand-200 bg-white p-8 lg:p-10 shadow-sm" data-delay="360">
           <p className="text-sm font-bold uppercase tracking-widest text-clay-600">Donaciones puntuales</p>
+          <div className="mt-4 flex items-start gap-4 rounded-2xl bg-forest-700/5 p-4 sm:p-5">
+            <div className="w-10 h-10 shrink-0 rounded-xl bg-forest-700 text-sand-50 flex items-center justify-center">
+              <GraduationCap size={20} strokeWidth={2} />
+            </div>
+            <p className="text-base leading-relaxed text-ink-700">
+              Con <span className="font-display text-xl font-semibold text-forest-700">45 €</span> cubres la escolarización anual de un niño o niña en Rutshuru.
+            </p>
+          </div>
           <div className="mt-4 grid gap-6 sm:grid-cols-2 sm:items-end">
             <div>
               <p className="text-sm font-semibold text-ink-500">Beneficiario</p>
@@ -63,6 +71,28 @@ export function GetInvolved() {
             </div>
           </div>
         </div>
+
+        <a
+          href={INSTAGRAM_URL}
+          target="_blank"
+          rel="noreferrer"
+          className="reveal mb-10 group flex items-center justify-between gap-6 rounded-3xl border border-sand-200 bg-white p-8 lg:p-10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all"
+          data-delay="380"
+        >
+          <div className="flex items-center gap-5">
+            <div className="w-14 h-14 shrink-0 rounded-2xl bg-sand-100 text-ink-700 flex items-center justify-center group-hover:bg-ink-800 group-hover:text-white transition-colors">
+              <Instagram size={24} strokeWidth={2} />
+            </div>
+            <div>
+              <p className="text-sm font-bold uppercase tracking-widest text-clay-600">Síguenos en Instagram</p>
+              <p className="mt-1 font-display text-2xl font-semibold text-ink-800">@elimu_ya_watoto</p>
+            </div>
+          </div>
+          <span className="inline-flex items-center gap-2 rounded-full bg-ink-800 px-5 py-2.5 text-sm font-semibold text-white transition-colors group-hover:bg-ink-700">
+            Ver perfil
+            <ArrowRight size={16} />
+          </span>
+        </a>
 
         <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
           <div className="reveal group rounded-3xl bg-white border border-sand-200 p-8 hover:shadow-xl hover:-translate-y-1 transition-all" data-delay="420">
