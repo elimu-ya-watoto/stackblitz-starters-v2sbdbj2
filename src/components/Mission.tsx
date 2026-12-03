@@ -83,6 +83,26 @@ export function Mission() {
                 <p className="mt-1 max-w-[150px] text-sm text-sand-100">niños y niñas apoyados actualmente</p>
               </div>
             </div>
+
+            <div className="reveal relative mt-10" data-delay="300">
+              <div className="relative aspect-square overflow-hidden rounded-3xl border-8 border-white bg-ink-100 shadow-2xl">
+                <img
+                  src="/WhatsApp_Image_2024-02-15_at_19.27.30.jpeg"
+                  alt="Cartel local informativo de Elimu Ya Watoto para el curso 2023/2024"
+                  className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink-900/80 via-ink-900/10 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
+                  <p className="max-w-sm font-display text-2xl font-semibold leading-tight text-white sm:text-3xl">
+                    Cartel local informativo de la organización
+                  </p>
+                  <p className="mt-1 text-sm font-semibold uppercase tracking-[0.18em] text-sand-100">
+                    Curso escolar 2023/2024
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
