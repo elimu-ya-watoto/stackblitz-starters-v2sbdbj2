@@ -29,17 +29,23 @@ export function Mission() {
               Quiénes somos
             </span>
             <h2 className="reveal mt-4 font-display text-4xl lg:text-5xl font-semibold text-ink-800 leading-[1.1] tracking-tight text-balance" data-delay="100">
-              Educación para los niños y niñas de Rutshuru.
+              ELIMU YA WATOTO – Educación para los niños y niñas
             </h2>
             <div className="reveal mt-8 space-y-5 text-lg text-ink-600 leading-relaxed" data-delay="200">
               <p>
-                <strong className="font-semibold text-ink-800">Elimu Ya Watoto</strong>, que significa “Educación para los niños” en swahili, es una asociación sin ánimo de lucro que apoya la educación universal para la infancia.
+                <strong className="font-semibold text-ink-800">Elimu Ya Watoto</strong>, que significa «Educación para los niños» en swahili, es una asociación sin ánimo de lucro comprometida con el derecho a una educación universal y con ofrecer oportunidades de futuro a niños y niñas en situación de vulnerabilidad.
               </p>
               <p>
-                Actualmente apoyamos a más de 100 niños y niñas en la zona de Rutshuru, al este de la República Democrática del Congo. La mayoría son huérfanos y víctimas del conflicto que asola esta región desde hace más de 30 años.
+                La iniciativa nació en 2018, a raíz de un conflicto que dejó a varios niños huérfanos y sin posibilidad de continuar sus estudios, al no poder sus familias asumir los gastos escolares. Ante esta realidad, decidimos poner en marcha un proyecto para garantizar que estos niños pudieran seguir aprendiendo y construyendo su futuro.
               </p>
               <p>
-                Nuestro compromiso es que la situación de vulnerabilidad no impida a la infancia ejercer su derecho a aprender.
+                Desde entonces, cada año hemos incorporado nuevos niños y niñas al programa, cubriendo los gastos necesarios para su escolarización, incluidos las matrículas, la ropa y el material escolar.
+              </p>
+              <p>
+                Actualmente, Elimu Ya Watoto apoya a más de 100 niños y niñas en la región de Rutshuru, al este de la República Democrática del Congo. La mayoría son huérfanos y víctimas de un conflicto que lleva más de 30 años asolando esta región.
+              </p>
+              <p>
+                Creemos que la educación es una herramienta fundamental para romper el ciclo de la pobreza, recuperar la esperanza y construir un futuro mejor. Por eso, trabajamos para que ningún niño o niña vea limitado su futuro por no poder acceder a la escuela.
               </p>
             </div>
 
