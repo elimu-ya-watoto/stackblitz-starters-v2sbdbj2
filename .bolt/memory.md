@@ -24,15 +24,15 @@
 - Hero: full-screen image with gentle Ken Burns zoom, single CTA.
 - Scroll-reveal fade-up animations via custom `useScrollReveal` hook (IntersectionObserver).
 - Impact counters animate count-up on scroll into view.
-- Testimonial carousel: arrow + dot navigation.
 - Dark section for programs grid (photo + Lucide icon + results tag per card).
 - Decorative blurred shapes for depth on colored sections.
 - Donation section ("Apóyanos"): green panel with 45 € schooling message (yellow amount, GraduationCap icon) above donation options.
 - Fully responsive; mobile-first Tailwind breakpoints.
-- "Quiénes somos" media: vertical stack of real org photos (user-supplied), each full-scene without cropping/collage, with rounded corners, shadow, gradient overlay, subtle hover, and caption band:
+- Former "Historias" section replaced by an image gallery: nav anchor kept, label changed to "Galería". Contains five user-supplied photos of the curso escolar 2026/2027; responsive card grid with a featured first image, balanced proportions, gradient overlays for text legibility, brief Spanish captions per photo, subtle hover effect. Old stories text/images removed entirely.
+- "Quiénes somos" media: vertical stack of real org photos (user-supplied), each full-scene without cropping/collage, rounded corners, shadow, gradient overlay, subtle hover, caption band:
   - Photo 1: "Entrega de material / Curso escolar 2026/2027".
-  - Photo 2 (below, same format): "Cartel local informativo de la organización / Curso escolar 2023/2024".
-  - User prefers full-scene photos over cropped collages; repeat this frame style for any added photos here.
+  - Photo 2: "Cartel local informativo de la organización / Curso escolar 2023/2024".
+  - User prefers full-scene photos over cropped collages; repeat this frame style for added photos here.
 
 ## Decisions, constraints & rationale
 
@@ -40,14 +40,14 @@
 - Imports use `@/` path alias → `src/`; components in `src/components/` wired in `App.tsx`.
 - Build and typecheck pass cleanly.
 - "Quiénes somos" section uses user copy: title "ELIMU YA WATOTO – Educación para los niños y niñas", five-paragraph body (name meaning, 2018 origin, program growth, 100+ children, education vision).
-- User provides real photos; prefer these over stock placeholders when available.
+- User provides real photos; prefer these over stock placeholders when available. Gallery now populated with real 2026/2027 course photos per user request.
 - Newsletter form and donation flow present but not wired to a backend.
 - 45 € schooling figure kept as donation-impact anchor (plausible; still unconfirmed).
 
 ## Open questions & assumptions
 
-- Other sections still use placeholder content: testimonials, hero/program images, contact details.
+- Remaining placeholder content: testimonials/hero/program images, contact details.
 - 45 € figure not yet confirmed against real data.
 - Backend for newsletter/donation (Supabase suggested) not yet requested or wired.
-- Style/copy preferences beyond "Quiénes somos" pending user feedback.
+- Style/copy preferences beyond "Quiénes somos" and "Galería" pending user feedback.
 - Remaining Unsplash images acceptable as placeholders until user supplies real photos.

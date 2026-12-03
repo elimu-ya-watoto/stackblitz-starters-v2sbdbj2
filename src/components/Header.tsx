@@ -4,7 +4,7 @@ import { Menu, X } from 'lucide-react';
 const NAV_LINKS = [
   { href: '#mision', label: 'Quiénes somos' },
   { href: '#impacto', label: 'Impacto' },
-  { href: '#historias', label: 'Historias' },
+  { href: '#historias', label: 'Galería' },
   { href: '#apoya', label: 'Apóyanos' },
 ];
 

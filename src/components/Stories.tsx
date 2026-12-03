@@ -1,106 +1,73 @@
-import { useState } from 'react';
-import { Quote, ChevronLeft, ChevronRight } from 'lucide-react';
-
-const STORIES = [
+const GALLERY_ITEMS = [
   {
-    name: 'La infancia de Rutshuru',
-    role: 'Más de 100 niños y niñas apoyados por Elimu Ya Watoto',
-    image: 'https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=600&q=80',
-    quote:
-      'La educación es un derecho universal. Elimu Ya Watoto trabaja para que los niños y niñas de Rutshuru puedan ejercerlo, incluso en un contexto marcado por el conflicto.',
+    image: '/WhatsApp_Image_2026-09-17_at_13.57.13_(1)_(1).jpeg',
+    alt: 'Entrega de material escolar a un alumno',
+    title: 'Entrega de material escolar',
   },
   {
-    name: 'Una oportunidad para aprender',
-    role: 'Educación universal para la infancia',
-    image: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80',
-    quote:
-      'Apoyar la educación es abrir una puerta al futuro. Cada niño y cada niña merece contar con esa oportunidad, independientemente de las circunstancias en las que haya nacido.',
+    image: '/WhatsApp_Image_2026-09-17_at_13.57.42_(1).jpeg',
+    alt: 'Cuadernos y material escolar preparados para la entrega',
+    title: 'Material preparado para el alumnado',
   },
   {
-    name: 'Rutshuru, Kivu Norte',
-    role: 'Este de la República Democrática del Congo',
-    image: 'https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=600&q=80',
-    quote:
-      'La mayoría de los niños y niñas a los que apoyamos son huérfanos y víctimas del conflicto que asola esta zona desde hace más de 30 años. La educación puede cambiar su horizonte.',
+    image: '/WhatsApp_Image_2026-09-17_at_13.57.34_(1).jpeg',
+    alt: 'Entrega de cuadernos y material escolar en la escuela',
+    title: 'Apoyo para seguir aprendiendo',
+  },
+  {
+    image: '/WhatsApp_Image_2026-09-17_at_13.57.26_(1).jpeg',
+    alt: 'Niños y niñas reciben calzado y material escolar',
+    title: 'Calzado y material para el curso',
+  },
+  {
+    image: '/WhatsApp_Image_2026-09-17_at_13.57.11_(1).jpeg',
+    alt: 'Alumnado de la escuela con sus materiales',
+    title: 'Una comunidad preparada para el curso',
   },
 ];
 
 export function Stories() {
-  const [active, setActive] = useState(0);
-  const story = STORIES[active];
-
-  const go = (dir: number) => {
-    setActive((prev) => (prev + dir + STORIES.length) % STORIES.length);
-  };
-
   return (
-    <section id="historias" className="py-24 lg:py-32 bg-sand-100">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
-        <div className="max-w-2xl mb-14">
-          <span className="reveal text-clay-600 font-semibold uppercase tracking-widest text-sm">
-            Historias
+    <section id="historias" className="bg-sand-100 py-24 lg:py-32">
+      <div className="mx-auto max-w-7xl px-6 lg:px-10">
+        <div className="mb-14 max-w-2xl">
+          <span className="reveal text-sm font-semibold uppercase tracking-widest text-clay-600">
+            Galería
           </span>
-          <h2 className="reveal mt-4 font-display text-4xl lg:text-5xl font-semibold text-ink-800 leading-[1.1] tracking-tight text-balance" data-delay="100">
-            La educación puede cambiar un futuro.
+          <h2
+            className="reveal mt-4 font-display text-4xl font-semibold leading-[1.1] tracking-tight text-ink-800 text-balance lg:text-5xl"
+            data-delay="100"
+          >
+            Curso escolar 2026/2027
           </h2>
+          <p className="reveal mt-6 text-lg leading-relaxed text-ink-600" data-delay="200">
+            Imágenes de la entrega de material escolar y del acompañamiento a los niños y niñas de Rutshuru.
+          </p>
         </div>
 
-        <div className="reveal grid lg:grid-cols-12 gap-8 lg:gap-12 items-center" data-delay="200">
-          {/* Image */}
-          <div className="lg:col-span-5">
-            <div className="relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl">
-              <img
-                key={active}
-                src={story.image}
-                alt={story.name}
-                className="w-full h-full object-cover animate-fade-in"
-                loading="lazy"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink-900/30 to-transparent" />
-            </div>
-          </div>
-
-          {/* Quote */}
-          <div className="lg:col-span-7">
-            <Quote size={48} className="text-clay-300" />
-            <blockquote className="mt-5 font-display text-2xl lg:text-3xl text-ink-800 leading-[1.3] tracking-tight text-balance">
-              «{story.quote}»
-            </blockquote>
-            <div className="mt-8">
-              <p className="font-semibold text-ink-800 text-lg">{story.name}</p>
-              <p className="text-ink-500 mt-0.5">{story.role}</p>
-            </div>
-
-            {/* Controls */}
-            <div className="mt-10 flex items-center gap-4">
-              <button
-                onClick={() => go(-1)}
-                className="w-11 h-11 rounded-full border border-ink-200 text-ink-600 flex items-center justify-center hover:bg-ink-800 hover:text-sand-50 hover:border-ink-800 transition-all"
-                aria-label="Historia anterior"
-              >
-                <ChevronLeft size={20} />
-              </button>
-              <button
-                onClick={() => go(1)}
-                className="w-11 h-11 rounded-full border border-ink-200 text-ink-600 flex items-center justify-center hover:bg-ink-800 hover:text-sand-50 hover:border-ink-800 transition-all"
-                aria-label="Historia siguiente"
-              >
-                <ChevronRight size={20} />
-              </button>
-              <div className="flex gap-2 ml-2">
-                {STORIES.map((_, i) => (
-                  <button
-                    key={i}
-                    onClick={() => setActive(i)}
-                    className={`h-2 rounded-full transition-all ${
-                      i === active ? 'w-8 bg-clay-500' : 'w-2 bg-ink-300'
-                    }`}
-                    aria-label={`Ir a la historia ${i + 1}`}
-                  />
-                ))}
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-6">
+          {GALLERY_ITEMS.map((item, index) => (
+            <figure
+              key={item.image}
+              className={`reveal group relative overflow-hidden rounded-3xl bg-ink-100 shadow-lg ${
+                index === 0 ? 'md:col-span-2 lg:col-span-3' : index === 1 ? 'lg:col-span-3' : 'lg:col-span-2'
+              }`}
+              data-delay={index * 80}
+            >
+              <div className={index === 0 ? 'aspect-[4/3] lg:aspect-[16/10]' : 'aspect-[4/3]'}>
+                <img
+                  src={item.image}
+                  alt={item.alt}
+                  className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                  loading="lazy"
+                />
               </div>
-            </div>
-          </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-ink-900/80 via-ink-900/5 to-transparent" />
+              <figcaption className="absolute inset-x-0 bottom-0 p-6 text-lg font-semibold leading-tight text-white sm:p-7">
+                {item.title}
+              </figcaption>
+            </figure>
+          ))}
         </div>
       </div>
     </section>
