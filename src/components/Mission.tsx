@@ -58,29 +58,29 @@ export function Mission() {
             </div>
           </div>
 
-          {/* Right — image collage */}
-          <div className="lg:col-span-5 relative">
+          {/* Right — featured story image */}
+          <div className="lg:col-span-5 relative lg:pt-6">
             <div className="reveal relative" data-delay="200">
-              <div className="rounded-3xl overflow-hidden shadow-xl aspect-[4/5]">
+              <div className="relative aspect-square overflow-hidden rounded-3xl border-8 border-white bg-ink-100 shadow-2xl">
                 <img
-                  src="https://images.unsplash.com/photo-1503676262388-6295db687b45?auto=format&fit=crop&w=900&q=80"
-                  alt="Niños y niñas en una actividad educativa"
-                  className="w-full h-full object-cover"
+                  src="/WhatsApp_Image_2026-09-17_at_13.57.13_(1).jpeg"
+                  alt="Entrega de material para el curso escolar 2026/2027"
+                  className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
                   loading="lazy"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink-900/80 via-ink-900/10 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
+                  <p className="max-w-xs font-display text-2xl font-semibold leading-tight text-white sm:text-3xl">
+                    Entrega de material
+                  </p>
+                  <p className="mt-1 text-sm font-semibold uppercase tracking-[0.18em] text-sand-100">
+                    Curso escolar 2026/2027
+                  </p>
+                </div>
               </div>
-              <div className="absolute -bottom-8 -left-8 w-40 h-40 lg:w-52 lg:h-52 rounded-2xl overflow-hidden shadow-2xl border-4 border-sand-50 hidden sm:block">
-                <img
-                  src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=500&q=80"
-                  alt="Libros y materiales educativos"
-                  className="w-full h-full object-cover"
-                  loading="lazy"
-                />
-              </div>
-              {/* Decorative caption */}
-              <div className="absolute -top-6 -right-4 lg:-right-8 bg-clay-500 text-sand-50 rounded-2xl px-5 py-4 shadow-lg max-w-[200px]">
+              <div className="absolute -top-4 -right-3 rounded-2xl bg-clay-500 px-5 py-4 text-sand-50 shadow-lg sm:-right-8">
                 <p className="font-display text-3xl font-semibold leading-none">100+</p>
-                <p className="text-sm mt-1 text-sand-100">niños y niñas apoyados actualmente</p>
+                <p className="mt-1 max-w-[150px] text-sm text-sand-100">niños y niñas apoyados actualmente</p>
               </div>
             </div>
           </div>
