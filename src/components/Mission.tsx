@@ -78,10 +78,6 @@ export function Mission() {
                   </p>
                 </div>
               </div>
-              <div className="absolute -top-4 -right-3 rounded-2xl bg-clay-500 px-5 py-4 text-sand-50 shadow-lg sm:-right-8">
-                <p className="font-display text-3xl font-semibold leading-none">100+</p>
-                <p className="mt-1 max-w-[150px] text-sm text-sand-100">niños y niñas apoyados actualmente</p>
-              </div>
             </div>
 
             <div className="reveal relative mt-10" data-delay="300">
