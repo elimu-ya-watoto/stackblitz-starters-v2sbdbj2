@@ -1,3 +1,6 @@
+import { useState } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+
 const GALLERY_ITEMS = [
   {
     image: '/WhatsApp_Image_2026-09-17_at_13.57.13_(1)_(1).jpeg',
@@ -27,6 +30,17 @@ const GALLERY_ITEMS = [
 ];
 
 export function Stories() {
+  const [active, setActive] = useState(0);
+  const item = GALLERY_ITEMS[active];
+
+  const goToPrevious = () => {
+    setActive((current) => (current - 1 + GALLERY_ITEMS.length) % GALLERY_ITEMS.length);
+  };
+
+  const goToNext = () => {
+    setActive((current) => (current + 1) % GALLERY_ITEMS.length);
+  };
+
   return (
     <section id="historias" className="bg-sand-100 py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -45,29 +59,62 @@ export function Stories() {
           </p>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-6">
-          {GALLERY_ITEMS.map((item, index) => (
-            <figure
-              key={item.image}
-              className={`reveal group relative overflow-hidden rounded-3xl bg-ink-100 shadow-lg ${
-                index === 0 ? 'md:col-span-2 lg:col-span-3' : index === 1 ? 'lg:col-span-3' : 'lg:col-span-2'
-              }`}
-              data-delay={index * 80}
-            >
-              <div className={index === 0 ? 'aspect-[4/3] lg:aspect-[16/10]' : 'aspect-[4/3]'}>
-                <img
-                  src={item.image}
-                  alt={item.alt}
-                  className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-                  loading="lazy"
-                />
-              </div>
-              <div className="absolute inset-0 bg-gradient-to-t from-ink-900/80 via-ink-900/5 to-transparent" />
-              <figcaption className="absolute inset-x-0 bottom-0 p-6 text-lg font-semibold leading-tight text-white sm:p-7">
+        <div className="reveal" data-delay="300">
+          <div className="group relative overflow-hidden rounded-[2rem] bg-ink-900 shadow-2xl">
+            <div className="aspect-[4/3] lg:aspect-[16/9]">
+              <img
+                key={active}
+                src={item.image}
+                alt={item.alt}
+                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.02] animate-fade-in"
+              />
+            </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-ink-900/85 via-ink-900/10 to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8 lg:p-10">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-sand-200">
+                Imagen {String(active + 1).padStart(2, '0')} / {String(GALLERY_ITEMS.length).padStart(2, '0')}
+              </p>
+              <h3 className="mt-2 max-w-xl font-display text-2xl font-semibold leading-tight text-white sm:text-3xl lg:text-4xl">
                 {item.title}
-              </figcaption>
-            </figure>
-          ))}
+              </h3>
+            </div>
+          </div>
+
+          <div className="mt-6 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-center gap-2" aria-label="Seleccionar fotografía">
+              {GALLERY_ITEMS.map((galleryItem, index) => (
+                <button
+                  key={galleryItem.image}
+                  type="button"
+                  onClick={() => setActive(index)}
+                  aria-label={`Ver ${galleryItem.title}`}
+                  aria-current={index === active}
+                  className={`h-2 rounded-full transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay-500 focus-visible:ring-offset-2 ${
+                    index === active ? 'w-10 bg-clay-500' : 'w-2 bg-ink-300 hover:bg-ink-500'
+                  }`}
+                />
+              ))}
+            </div>
+
+            <div className="flex items-center gap-3">
+              <button
+                type="button"
+                onClick={goToPrevious}
+                aria-label="Fotografía anterior"
+                className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-600 transition-all hover:border-ink-800 hover:bg-ink-800 hover:text-sand-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay-500 focus-visible:ring-offset-2"
+              >
+                <ChevronLeft size={20} />
+              </button>
+              <button
+                type="button"
+                onClick={goToNext}
+                aria-label="Siguiente fotografía"
+                className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-600 transition-all hover:border-ink-800 hover:bg-ink-800 hover:text-sand-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay-500 focus-visible:ring-offset-2"
+              >
+                <ChevronRight size={20} />
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
