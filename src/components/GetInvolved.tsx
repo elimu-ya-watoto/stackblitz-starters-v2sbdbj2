@@ -100,10 +100,9 @@ export function GetInvolved() {
             <p className="mt-3 text-ink-600 leading-relaxed">¿Tienes alguna pregunta o quieres colaborar de otra manera? Escríbenos.</p>
             <a
               href="mailto:elimuyawatoto@gmail.com"
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-ocean-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-ocean-700"
+              className="mt-6 inline-block text-base font-semibold text-ocean-700 underline decoration-ocean-300 underline-offset-4 transition-colors hover:text-ocean-900"
             >
-              Enviar un email
-              <ArrowRight size={16} />
+              elimuyawatoto@gmail.com
             </a>
           </div>
         </div>
