@@ -5,7 +5,7 @@
 - Homepage for Spanish-language NGO "Elimu Ya Watoto" (swahili: "Educación para los niños") — education-focused nonprofit.
 - Focus: universal right to education and future opportunities for vulnerable children; covers school fees, matrículas, ropa y material escolar.
 - Context: region of Rutshuru, eastern DRC; children mostly orphans of a conflict ongoing 30+ years.
-- Founded 2018 after conflict left children orphaned and unable to afford school; currently supports 100+ niños y niñas (confirmed by user).
+- Founded 2018 after conflict left children orphaned and unable to afford school; currently supports 100+ niños y niñas.
 - Audience: Spanish-speaking visitors, donors, volunteers, potential partners.
 - Production-ready, fully featured single-page homepage.
 
@@ -28,19 +28,20 @@
 - Decorative blurred shapes for depth on colored sections.
 - Donation section ("Apóyanos"): green panel with 45 € schooling message (yellow amount, GraduationCap icon) above donation options.
 - Fully responsive; mobile-first Tailwind breakpoints.
-- Former "Historias" section replaced by an image gallery: nav anchor kept, label changed to "Galería". Contains five user-supplied photos of the curso escolar 2026/2027; responsive card grid with a featured first image, balanced proportions, gradient overlays for text legibility, brief Spanish captions per photo, subtle hover effect. Old stories text/images removed entirely.
-- "Quiénes somos" media: vertical stack of real org photos (user-supplied), each full-scene without cropping/collage, rounded corners, shadow, gradient overlay, subtle hover, caption band:
-  - Photo 1: "Entrega de material / Curso escolar 2026/2027".
-  - Photo 2: "Cartel local informativo de la organización / Curso escolar 2023/2024".
-  - User prefers full-scene photos over cropped collages; repeat this frame style for added photos here.
+- Former "Historias" section replaced by an image gallery: nav anchor kept, label changed to "Galería". Contains five user-supplied photos of the curso escolar 2026/2027; responsive card grid with a featured first image, balanced proportions, gradient overlays for text legibility, brief Spanish captions per photo, subtle hover effect.
+- "Quiénes somos" media: vertical stack of real org photos (user-supplied), each full-scene without cropping/collage, rounded corners, shadow, gradient overlay, subtle hover, caption band. User prefers full-scene photos over cropped collages; repeat this frame style for added photos.
+- Carousels pattern (user-requested, established):
+  - First carousel: "Curso escolar 2026/2027" gallery photos.
+  - Second carousel below it: header two-part — kicker "Iniciativa" + title "Kilómetros por la educación" — with five user-supplied marathon photos titled Marathon Madrid 2024 (1), 2023 (2), 2022 (2).
+  - Independent navigation per carousel: own arrows and dot indicators; images served from `public/` folder paths.
 
 ## Decisions, constraints & rationale
 
 - Stack: Vite + React, JSX, Tailwind CSS, Lucide React icons only — no extra UI/icon packages.
 - Imports use `@/` path alias → `src/`; components in `src/components/` wired in `App.tsx`.
 - Build and typecheck pass cleanly.
-- "Quiénes somos" section uses user copy: title "ELIMU YA WATOTO – Educación para los niños y niñas", five-paragraph body (name meaning, 2018 origin, program growth, 100+ children, education vision).
-- User provides real photos; prefer these over stock placeholders when available. Gallery now populated with real 2026/2027 course photos per user request.
+- "Quiénes somos" section uses user copy: title "ELIMU YA WATOTO – Educación para los niños y niñas", five-paragraph body.
+- User provides real photos; prefer these over stock placeholders when available. Gallery populated with real 2026/2027 course photos; marathon carousel uses user-supplied photos.
 - Newsletter form and donation flow present but not wired to a backend.
 - 45 € schooling figure kept as donation-impact anchor (plausible; still unconfirmed).
 
@@ -49,5 +50,5 @@
 - Remaining placeholder content: testimonials/hero/program images, contact details.
 - 45 € figure not yet confirmed against real data.
 - Backend for newsletter/donation (Supabase suggested) not yet requested or wired.
-- Style/copy preferences beyond "Quiénes somos" and "Galería" pending user feedback.
 - Remaining Unsplash images acceptable as placeholders until user supplies real photos.
+- Marathon photos live in `public/` — verify deployment/hosting handles public folder assets as expected.
