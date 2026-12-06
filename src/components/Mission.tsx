@@ -49,13 +49,6 @@ export function Mission() {
               </p>
             </div>
 
-            <div className="reveal mt-10 flex flex-wrap gap-3" data-delay="300">
-              {['Educación universal', 'Apoyo a la infancia', 'Rutshuru', 'Derechos de la niñez', 'Acción solidaria'].map((tag) => (
-                <span key={tag} className="px-4 py-2 rounded-full bg-forest-50 text-forest-700 text-sm font-medium border border-forest-100">
-                  {tag}
-                </span>
-              ))}
-            </div>
           </div>
 
           {/* Right — featured story image */}
