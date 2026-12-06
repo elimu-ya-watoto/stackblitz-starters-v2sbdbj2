@@ -28,11 +28,11 @@
 - Decorative blurred shapes for depth on colored sections.
 - Donation section ("Apóyanos"): green panel with 45 € schooling message (yellow amount, GraduationCap icon) above donation options.
 - Fully responsive; mobile-first Tailwind breakpoints.
-- Former "Historias" section replaced by an image gallery: nav anchor kept, label changed to "Galería". Contains five user-supplied photos of the curso escolar 2026/2027; responsive card grid with a featured first image, balanced proportions, gradient overlays for text legibility, brief Spanish captions per photo, subtle hover effect.
-- "Quiénes somos" media: vertical stack of real org photos (user-supplied), each full-scene without cropping/collage, rounded corners, shadow, gradient overlay, subtle hover, caption band. User prefers full-scene photos over cropped collages; repeat this frame style for added photos.
+- "Galería" section (nav anchor kept from former "Historias"): five user-supplied photos of the curso escolar 2026/2027; responsive card grid with featured first image, gradient overlays, Spanish captions, subtle hover.
+- "Quiénes somos" media: vertical stack of real org photos, each full-scene without cropping/collage, rounded corners, shadow, gradient overlay, caption band. User prefers full-scene photos over cropped collages; repeat this frame style for added photos.
 - Carousels pattern (user-requested, established):
   - First carousel: "Curso escolar 2026/2027" gallery photos.
-  - Second carousel below it: header two-part — kicker "Iniciativa" + title "Kilómetros por la educación" — with five user-supplied marathon photos titled Marathon Madrid 2024 (1), 2023 (2), 2022 (2).
+  - Second carousel: kicker "Iniciativa" + title "Kilómetros por la educación", five user-supplied marathon photos (Marathon Madrid 2024–2022).
   - Independent navigation per carousel: own arrows and dot indicators; images served from `public/` folder paths.
 
 ## Decisions, constraints & rationale
@@ -40,8 +40,10 @@
 - Stack: Vite + React, JSX, Tailwind CSS, Lucide React icons only — no extra UI/icon packages.
 - Imports use `@/` path alias → `src/`; components in `src/components/` wired in `App.tsx`.
 - Build and typecheck pass cleanly.
+- "Quiénes somos" intro includes a "Rutshuru (Google Maps)" inline link to the location's Google Maps geolocation, opening in a new tab.
+- Impact stats updated per user data: registration number removed; now "9 años apoyando a la infancia de Rutshuru" and "8 Centros escolares" (replacing "1 Derecho que defendemos").
 - "Quiénes somos" section uses user copy: title "ELIMU YA WATOTO – Educación para los niños y niñas", five-paragraph body.
-- User provides real photos; prefer these over stock placeholders when available. Gallery populated with real 2026/2027 course photos; marathon carousel uses user-supplied photos.
+- User provides real photos; prefer these over stock placeholders when available.
 - Newsletter form and donation flow present but not wired to a backend.
 - 45 € schooling figure kept as donation-impact anchor (plausible; still unconfirmed).
 
@@ -51,4 +53,4 @@
 - 45 € figure not yet confirmed against real data.
 - Backend for newsletter/donation (Supabase suggested) not yet requested or wired.
 - Remaining Unsplash images acceptable as placeholders until user supplies real photos.
-- Marathon photos live in `public/` — verify deployment/hosting handles public folder assets as expected.
+- Marathon photos live in `public/` — verify deployment handles public folder assets as expected.

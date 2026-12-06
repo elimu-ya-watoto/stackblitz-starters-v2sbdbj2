@@ -1,6 +1,7 @@
 import { ArrowRight, Instagram, Play } from 'lucide-react';
 
 const INSTAGRAM_URL = 'https://www.instagram.com/elimu_ya_watoto?jplx=aDRucjV6dGttNXI=';
+const RUTSHURU_MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=Rutshuru%2C%20Democratic%20Republic%20of%20the%20Congo';
 
 export function Hero() {
   return (
@@ -40,7 +41,16 @@ export function Hero() {
             className="reveal mt-7 text-lg lg:text-xl text-sand-100/90 leading-relaxed max-w-2xl"
             data-delay="350"
           >
-            Apoyamos la educación universal para la infancia en Rutshuru, al este de la República Democrática del Congo, donde más de 100 niños y niñas encuentran una oportunidad para aprender.
+            Apoyamos la educación universal para la infancia en Rutshuru (
+            <a
+              href={RUTSHURU_MAPS_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="font-semibold text-sand-50 underline decoration-clay-300 underline-offset-4 transition-colors hover:text-clay-200"
+            >
+              Google Maps
+            </a>
+            ), al este de la República Democrática del Congo, donde más de 100 niños y niñas encuentran una oportunidad para aprender.
           </p>
 
           <div className="reveal flex flex-col sm:flex-row gap-4 mt-10" data-delay="500">

@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 
 const STATS = [
   { value: 100, suffix: '+', label: 'Niños y niñas apoyados', sub: 'en la zona de Rutshuru' },
-  { value: 1, suffix: '', label: 'Derecho que defendemos', sub: 'la educación para todos' },
+  { value: 8, suffix: '', label: 'Centros escolares', sub: 'en la zona de Rutshuru' },
   { value: 30, suffix: '+', label: 'Años de conflicto', sub: 'que afecta a la región' },
-  { value: 627240, suffix: '', label: 'Número de registro', sub: 'Registro Nacional de Asociaciones' },
+  { value: 9, suffix: '', label: 'Años apoyando a la infancia', sub: 'de Rutshuru' },
 ];
 
 function Counter({ value, suffix }: { value: number; suffix: string }) {
