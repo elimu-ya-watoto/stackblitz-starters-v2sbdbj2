@@ -42,6 +42,29 @@ const SCHOOL_GALLERY: GalleryItem[] = [
   },
 ];
 
+const SCHOOL_2023_GALLERY: GalleryItem[] = [
+  {
+    image: '/WhatsApp_Image_2024-02-15_at_17.56.03 copy.jpeg',
+    alt: 'Grupo de alumnos y alumnas de Rutshuru delante de su escuela',
+    title: 'Alumnado de Rutshuru',
+  },
+  {
+    image: '/WhatsApp_Image_2024-02-15_at_19.27.30 copy.jpeg',
+    alt: 'Cartel de Elimu Ya Watoto sobre el curso escolar 2023/2024',
+    title: 'Proyecto educativo 2023/2024',
+  },
+  {
+    image: '/WhatsApp_Image_2024-02-15_at_17.56.04_(2).jpeg',
+    alt: 'Niños y niñas reciben calzado escolar',
+    title: 'Calzado escolar para la infancia',
+  },
+  {
+    image: '/WhatsApp_Image_2024-02-15_at_17.56.05_(1)_(1).jpeg',
+    alt: 'Alumnado de Rutshuru con material escolar',
+    title: 'Material escolar para aprender',
+  },
+];
+
 const MARATHON_GALLERY: GalleryItem[] = [
   {
     image: '/20240428_092925.jpg',
@@ -172,6 +195,14 @@ export function Stories() {
           description="Imágenes de la entrega de material escolar y del acompañamiento a los niños y niñas de Rutshuru."
           items={SCHOOL_GALLERY}
         />
+
+        <div className="mt-24 border-t border-sand-200 pt-24 lg:mt-32 lg:pt-32">
+          <PhotoCarousel
+            eyebrow="Galería"
+            heading="Curso escolar 2023/2024"
+            items={SCHOOL_2023_GALLERY}
+          />
+        </div>
 
         <div className="mt-24 border-t border-sand-200 pt-24 lg:mt-32 lg:pt-32">
           <PhotoCarousel
