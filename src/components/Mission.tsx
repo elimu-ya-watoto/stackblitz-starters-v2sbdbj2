@@ -55,11 +55,11 @@ export function Mission() {
               </span>
               <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 <article className="overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-sm">
-                  <div className="aspect-[4/3] overflow-hidden bg-sand-100">
+                  <div className="aspect-[4/5] overflow-hidden rounded-t-2xl bg-sand-100">
                     <img
                       src="/Fede.png"
                       alt="Federico Navarro"
-                      className="h-full w-full object-contain"
+                      className="h-full w-full object-cover"
                       loading="lazy"
                     />
                   </div>
@@ -70,11 +70,11 @@ export function Mission() {
                 </article>
 
                 <article className="overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-sm">
-                  <div className="aspect-[4/3] overflow-hidden bg-sand-100">
+                  <div className="aspect-[4/5] overflow-hidden rounded-t-2xl bg-sand-100">
                     <img
-                      src="/David_y_Papias.png"
+                      src="/descargar.jpg"
                       alt="David Sáez y Papias Segihobe"
-                      className="h-full w-full object-contain"
+                      className="h-full w-full object-cover"
                       loading="lazy"
                     />
                   </div>
@@ -87,11 +87,11 @@ export function Mission() {
                 </article>
 
                 <article className="overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-sm">
-                  <div className="aspect-[4/3] overflow-hidden bg-sand-100">
+                  <div className="aspect-[4/5] overflow-hidden rounded-t-2xl bg-sand-100">
                     <img
                       src="/Javi.png"
                       alt="Javier Blázquez"
-                      className="h-full w-full object-contain"
+                      className="h-full w-full object-cover"
                       loading="lazy"
                     />
                   </div>
