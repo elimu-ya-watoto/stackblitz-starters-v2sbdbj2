@@ -49,6 +49,59 @@ export function Mission() {
               </p>
             </div>
 
+            <div className="reveal mt-12" data-delay="300">
+              <span className="text-clay-600 font-semibold uppercase tracking-widest text-sm">
+                Equipo Humano
+              </span>
+              <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                <article className="overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-sm">
+                  <div className="aspect-[4/3] overflow-hidden bg-sand-100">
+                    <img
+                      src="/Fede.png"
+                      alt="Federico Navarro"
+                      className="h-full w-full object-contain"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="p-5">
+                    <h3 className="font-display text-xl font-semibold text-ink-800">Federico Navarro</h3>
+                    <p className="mt-1 text-sm font-medium text-clay-600">Secretario</p>
+                  </div>
+                </article>
+
+                <article className="overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-sm">
+                  <div className="aspect-[4/3] overflow-hidden bg-sand-100">
+                    <img
+                      src="/David_y_Papias.png"
+                      alt="David Sáez y Papias Segihobe"
+                      className="h-full w-full object-contain"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="p-5">
+                    <h3 className="font-display text-xl font-semibold text-ink-800">David Sáez</h3>
+                    <p className="mt-1 text-sm font-medium text-clay-600">Presidente</p>
+                    <h3 className="mt-4 font-display text-xl font-semibold text-ink-800">Papias Segihobe</h3>
+                    <p className="mt-1 text-sm font-medium text-clay-600">Representante en Rutshuru</p>
+                  </div>
+                </article>
+
+                <article className="overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-sm">
+                  <div className="aspect-[4/3] overflow-hidden bg-sand-100">
+                    <img
+                      src="/Javi.png"
+                      alt="Javier Blázquez"
+                      className="h-full w-full object-contain"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="p-5">
+                    <h3 className="font-display text-xl font-semibold text-ink-800">Javier Blázquez</h3>
+                    <p className="mt-1 text-sm font-medium text-clay-600">Tesorero</p>
+                  </div>
+                </article>
+              </div>
+            </div>
           </div>
 
           {/* Right — featured story image */}

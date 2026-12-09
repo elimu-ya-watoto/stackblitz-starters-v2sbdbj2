@@ -35,6 +35,7 @@
   2. "Curso escolar 2023/2024" — four user-supplied photos, each with its own title.
   3. Kicker "Iniciativa" + title "Kilómetros por la educación", five marathon photos (Marathon Madrid 2024–2022).
   - Independent navigation per carousel: own arrows and dot indicators; images served from `public/` folder paths.
+- "Equipo Humano" subsection added in "Quiénes somos" right after the descriptive text: photo cards with full-scene framing, name + cargo per person, matching section style.
 
 ## Decisions, constraints & rationale
 
@@ -44,13 +45,14 @@
 - "Quiénes somos" intro includes a "Rutshuru (Google Maps)" inline link to Google Maps geolocation, opening in a new tab.
 - Impact stats updated per user data: registration number removed; "9 años apoyando a la infancia de Rutshuru" and "8 Centros escolares".
 - "Quiénes somos" section uses user copy: title "ELIMU YA WATOTO – Educación para los niños y niñas", five-paragraph body.
+- Team roster (user-provided): Federico Navarro (Secretario), David Sáez (Presidente), Papias Segihobe (Representante en Rutshuru), Javier Blázquez (Tesorero). Note: user's list grouped items oddly (Presidente + Representante as one item) but they are rendered as four distinct people.
 - User provides real photos; prefer these over stock placeholders when available.
 - Newsletter form and donation flow present but not wired to a backend.
 - 45 € schooling figure kept as donation-impact anchor (plausible; still unconfirmed).
 
 ## Open questions & assumptions
 
-- Remaining placeholder content: testimonials/hero/program images, contact details.
+- Remaining placeholder content: testimonials/hero/program images, contact details, and team member photos (may still be placeholders until user supplies real portraits).
 - 45 € figure not yet confirmed against real data.
 - Backend for newsletter/donation (Supabase suggested) not yet requested or wired.
 - Remaining Unsplash images acceptable as placeholders until user supplies real photos.
